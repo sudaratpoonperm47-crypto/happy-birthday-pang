@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday P'Pang</title>
+
+<style>
+body{
+    margin:0;
+    font-family:'Segoe UI',sans-serif;
+    background:linear-gradient(135deg,#ffd6e7,#ffeef5);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.card{
+    width:90%;
+    max-width:700px;
+    background:white;
+    padding:30px;
+    border-radius:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,.1);
+    text-align:center;
+}
+
+h1{
+    color:#ff4f8b;
+}
+
+input{
+    width:180px;
+    padding:12px;
+    border:2px solid #ffb6d0;
+    border-radius:12px;
+    text-align:center;
+    font-size:18px;
+}
+
+button{
+    margin-top:15px;
+    padding:12px 25px;
+    border:none;
+    border-radius:12px;
+    background:#ff6fa7;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#ff4f8b;
+}
+
+#birthday{
+    display:none;
+    text-align:left;
+    line-height:1.9;
+}
+
+.title{
+    text-align:center;
+}
+
+p{
+    color:#555;
+}
+
+.footer{
+    text-align:center;
+    margin-top:20px;
+    font-weight:bold;
+    color:#ff4f8b;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<div id="login">
+<h1>🎀 เว็บไซต์นี้สร้างมาเพื่อพี่แป้งคนเดียว 🎀</h1>
+
+<p>ยืนยันความน่ารักของพี่แป้ง</p>
+
+<input type="password" id="password" placeholder="รหัส 4 หลัก">
+
+<br>
+
+<button onclick="checkPassword()">เข้าเว็บไซต์ 💖</button>
+
+<p>Hint : วันเกิด 20/06</p>
+</div>
+
+<div id="birthday">
+
+<h1 class="title">🎂 Happy Birthday P'Pang 🎂</h1>
+
+<p>
+สุขสันต์วันเกิดนะคะพี่แป้ง 💖<br><br>
+
+วันนี้เป็นอีกหนึ่งวันพิเศษของคนที่น่ารักที่สุดคนหนึ่งของหนู 🎂✨<br><br>
+
+ขอให้พี่แป้งมีความสุขมาก ๆ ในทุกวัน สุขภาพแข็งแรง สมหวังในทุกเรื่องที่ตั้งใจ และได้พบเจอแต่คนดี ๆ กับเรื่องราวดี ๆ ที่เข้ามาเติมเต็มรอยยิ้มในชีวิตนะคะ<br><br>
+
+ขอให้รอยยิ้มของพี่แป้งอยู่กับพี่ไปตลอดทั้งปี และขอให้ปีนี้เป็นปีที่เต็มไปด้วยความสำเร็จ ความรัก ความอบอุ่น และความสุขมากกว่าทุกปีที่ผ่านมา ✨🌷<br><br>
+
+ขอบคุณที่เป็นพี่คอยอยู่เคียงข้างหนูเสมอ ไม่ว่าจะในช่วงเวลาที่ดีหรือวันที่เหนื่อยล้า การได้รู้จักพี่แป้งเป็นหนึ่งในเรื่องราวดี ๆ ของหนูเลยนะคะ 🫶🏻<br><br>
+
+สิ่งดี ๆ ที่พี่แป้งมอบให้หนู ไม่ว่าจะเป็นกำลังใจ ความห่วงใย หรือรอยยิ้ม ขอให้ย้อนกลับไปหาพี่เป็นร้อยเป็นพันเท่าเลยนะคะ 💐💖<br><br>
+
+ขอให้วันเกิดปีนี้เต็มไปด้วยความสุขน้าา 🥳
+</p>
+
+<div class="footer">
+🎉 Happy Birthday 🎉<br>
+ขอให้พี่แป้งมีความสุขมาก ๆ นะคะ 🐱
+</div>
+
+</div>
+
+</div>
+
+<script>
+function checkPassword(){
+    const password = document.getElementById("password").value;
+
+    if(password === "2006"){
+        document.getElementById("login").style.display = "none";
+        document.getElementById("birthday").style.display = "block";
+    }else{
+        alert("รหัสไม่ถูกต้อง 🥺");
+    }
+}
+</script>
+
+</body>
+</html>
